@@ -118,7 +118,7 @@ CLAUDE.mdに必ず含める禁止リスト:
 
 `references/claude-md-template.md` を読み、技術スタック・ディレクトリ構成・プロジェクト概要だけ差し替える。原則2〜5に関わるルール部分はテンプレのまま維持する(弱めない)。
 
-ファイル構成は、本文をAGENTS.mdに書き、CLAUDE.mdは `@AGENTS.md` のインポート1行とClaude固有の追記だけにする(Codexと共用するため)。
+ファイル構成は、本文をAGENTS.mdに書き、CLAUDE.mdは `@AGENTS.md` のインポート1行とClaude固有の追記だけにする(Codexと共用するため)。Codexも使う構成なら、テンプレ §6.8(別のモデルへの相談)は CLAUDE.md の追記側に置く。
 
 spec.md は `docs/spec.md` に置く。リポジトリ直下に置く文書は AGENTS.md / CLAUDE.md / WORKLOG.md / README.md の4つだけで、それ以外は docs/ 配下にする。テンプレ §11 の文書表に従い、WORKLOG.md(「現在地」「経緯」の見出しだけ)、docs/KNOWN_ISSUES.md、docs/PROJECT_SUMMARY.md、docs/worklog/(空)、docs/specs/(空)、docs/notes/(空) の骨格も一緒に作る。テスター配布がないプロジェクトでは changelog の行を消す。
 
